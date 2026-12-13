@@ -25,7 +25,7 @@ cask "fibe" do
 
   name "fibe"
   desc "Official Go SDK, CLI, and MCP server for the Fibe platform"
-  homepage "https://github.com/fibegg/sdk"
+  homepage "https://whats.fibe.gg/sdk/intro/"
 
   livecheck do
     skip "Auto-generated on release."
